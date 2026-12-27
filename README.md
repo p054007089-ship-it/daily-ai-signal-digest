@@ -6,12 +6,12 @@
 A free, ad-free **daily Top-5 archive** for AI engineers, MCP builders, and indie developers. Every entry links directly to an original primary source verified `HTTP 200` before publishing, distilled into short source excerpts (<=220 chars) with zero copied full articles.
 
 <p align="center">
-  <strong><a href="https://hocheung5.gumroad.com/l/ai-builder-signal-daily" target="_blank" rel="noopener">Subscribe to the Full 4-Track Daily Briefing — $2.88/mo or $25/yr (Pro Archive $9.99/mo) &nearr;</a></strong>
+  <strong><a href="https://hocheung5.gumroad.com/l/ai-builder-signal-daily" target="_blank" rel="noopener">Subscribe to the Full 4-Track Daily Briefing — $2.88/mo or $25/yr (Pro $9.99/mo or $89/yr) &nearr;</a></strong>
 </p>
 
 ## Free Archive vs. Paid Membership
 
-| Feature | GitHub (this repo, Free) | Core Daily ($2.88/mo or $25/yr) | Pro Deep-Dive ($9.99/mo) |
+| Feature | GitHub (this repo, Free) | Core Daily ($2.88/mo or $25/yr) | Pro Deep-Dive ($9.99/mo or $89/yr) |
 | :--- | :---: | :---: | :---: |
 | Verified Top-5 daily signals (Markdown) | Included | Included | Included |
 | Full **4-track edition** (Agents/MCP, Local LLMs, Media/GameDev, Indie Tools) | — | **Included** | **Included** |
