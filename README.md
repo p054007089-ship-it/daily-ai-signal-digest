@@ -21,6 +21,8 @@ A free, ad-free **daily Top-5 archive** for AI engineers, MCP builders, and indi
 
 ## Latest Sample
 
+- Issue #3 (`2026-12-30`): [`issues/2026-12-30_issue3_free.md`](issues/2026-12-30_issue3_free.md) (`20` total verified items in the full Pro issue).
+
 - Issue #2 (`2026-12-29`): [`issues/2026-12-29_issue2_free.md`](issues/2026-12-29_issue2_free.md) (`17` total verified items in the full Pro issue).
 
 - Issue #1 (`2026-12-28`): [`issues/2026-12-28_issue1_free.md`](issues/2026-12-28_issue1_free.md) (`20` total verified items in the full Pro issue).
